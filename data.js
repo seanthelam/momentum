@@ -10,11 +10,11 @@ window.HUB = {};
 
 HUB.CONFIG = {
   siteName: "Momentum",
-  org: "Colorado College Physics",
-  // OPTIONAL live feed: publish a Google Sheet as CSV and paste the URL.
+  org: "CC Society of Physics Students",
+  // OPTIONAL live feed: publish a Google Sheet as CSV and paste the URL. - THIS IS A REMINDER TO DO LATER
   // Columns: id,title,org,domain,location,track,field,status,deadline,window,url,notes,added,cc,confirm,hide
   jobsCsvUrl: "",
-  contactEmail: "momentum@example.edu", // TODO: replace
+  contactEmail: "s_lam2023@coloradocollege.edu", 
   sampleAlumni: true
 };
 
@@ -188,9 +188,9 @@ HUB.CAREERS = [
   },
   {
     id: "gradeng", icon: "⬡", name: "Grad School: Applied Physics & Engineering",
-    blurb: "Materials science, applied physics, and engineering programs reward physics and chemistry preparation and prize research experience and computational ability.",
-    courses: { "p-solid":1,"p-thermo":1,"ch-phys":1,"m-de":1,"p-em":1, "ch-inorg":2,"p-qm":2,"p-comp":2,"ch-anal":2,"c-intro":2, "p-lab":3,"p-research":3 },
-    skills: ["Materials characterization", "Computational methods (DFT, MD, ML)", "Research statement tied to a faculty member's work", "Evidence of independent projects"],
+    blurb: "Applied physics and engineering programs reward physics preparation and prize research experience and computational ability. Depending on the type of engineering, it is recommended to pair your physics with chemistry, environmental science, geology, and/or other disciplines.",
+    courses: { "p-mech":1,"p-solid":1,"p-thermo":1,"ch-phys":3,"m-de":1,"m-linalg":1,"p-em":1, "ch-inorg":3,"p-qm":2,"p-comp":2,"ch-anal":3,"c-intro":2, "p-lab":3,"p-research":3 },
+    skills: ["Materials characterization (if Materials Science and Engineering)", "Computational methods (DFT, MD, ML) (if Computational Research in Engineering)", "Research statement tied to a faculty member's work", "Evidence of independent projects"],
     roles: ["MS or PhD student (research-based programs are typically funded)", "Industry R&D after MS"],
     employers: ["MSE, applied physics, and engineering departments", "Fellowships: NSF GRFP, DOE CSGF, NDSEG"],
     grad: "Standalone PhD tracks vs. interdisciplinary tracks differ in admissions — read each program's page carefully.",
