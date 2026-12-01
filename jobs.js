@@ -7,10 +7,9 @@
   const st = { q: "", track: "All", field: "All", region: "All", topics: new Set(), sort: "deadline", open: false, saved: false, cc: false };
 
   /* ---------- Location + topic helpers ---------- */
-  const REGIONS = ["Colorado", "West", "Southwest", "Midwest", "Northeast & Mid-Atlantic", "South", "Nationwide / Remote", "International"];
+  const REGIONS = ["West", "Southwest", "Midwest", "Northeast & Mid-Atlantic", "South", "Nationwide / Remote", "International"];
   const STATE_REGION = {
-    CO: "Colorado",
-    CA: "West", WA: "West", OR: "West", MT: "West", UT: "West", ID: "West", NV: "West", WY: "West", AK: "West", HI: "West",
+    CO: "West", CA: "West", WA: "West", OR: "West", MT: "West", UT: "West", ID: "West", NV: "West", WY: "West", AK: "West", HI: "West",
     NM: "Southwest", TX: "Southwest", AZ: "Southwest", OK: "Southwest",
     IL: "Midwest", MI: "Midwest", OH: "Midwest", IN: "Midwest", WI: "Midwest", MN: "Midwest", IA: "Midwest", MO: "Midwest", KS: "Midwest", NE: "Midwest", ND: "Midwest", SD: "Midwest",
     NY: "Northeast & Mid-Atlantic", PA: "Northeast & Mid-Atlantic", MA: "Northeast & Mid-Atlantic", NJ: "Northeast & Mid-Atlantic", MD: "Northeast & Mid-Atlantic", DC: "Northeast & Mid-Atlantic", CT: "Northeast & Mid-Atlantic", RI: "Northeast & Mid-Atlantic", VT: "Northeast & Mid-Atlantic", NH: "Northeast & Mid-Atlantic", ME: "Northeast & Mid-Atlantic", DE: "Northeast & Mid-Atlantic", VA: "Northeast & Mid-Atlantic",
