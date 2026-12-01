@@ -466,3 +466,8 @@ h1, .page-hero h1 { background: none; -webkit-text-fill-color: currentColor; col
 ::selection { background: var(--gold); color: var(--ink); }
 .plain-list code, p code, li code { overflow-wrap: anywhere; word-break: break-word; white-space: normal; }
 .filter-group > .lbl, .sem h3, .pool h3, .course-group h4 { color: var(--gold-bright); }
+
+.tag-loc { border-color: #9aa89a; color: #3f5b45; background: rgba(63,139,82,.08); }
+.topics-line { font-size: .8rem; color: var(--muted-2); margin-top: .15rem; }
+.filter-group .lbl small { font-weight: 400; }
+[hidden] { display: none !important; }
