@@ -62,7 +62,6 @@
       </div>
       <div class="side">
         <span class="deadline">${when}</span>
-        ${j.confirm ? '<span class="confirm">Confirm dates on official page</span>' : ""}
         <div class="row">
           <button type="button" class="save" data-save="${esc(j.id)}" aria-pressed="${saved.has(j.id)}" aria-label="Save ${esc(j.title)}" title="Save">${saved.has(j.id) ? "★" : "☆"}</button>
           <a class="btn btn-gold btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer" ${dead ? 'aria-disabled="true" tabindex="-1"' : ""}>${dead ? "Closed" : j.track === "Grad School" ? "View program" : "Apply"} <span aria-hidden="true">↗</span></a>
