@@ -85,6 +85,7 @@
           o.cc = yes(o.cc); o.confirm = yes(o.confirm); o.hide = yes(o.hide);
           o.status = (o.status || "rolling").toLowerCase();
           o.field = o.field || "Other"; o.location = o.location || "";
+          o.topics = (o.topics || "").split(/[;|,]/).map((x) => x.trim()).filter(Boolean);
           return o;
         }).filter((o) => o.hide || (o.title && o.org && o.url));
         const map = new Map(base.map((j) => [j.id, j]));
