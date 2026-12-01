@@ -42,7 +42,8 @@
               <span class="icon" aria-hidden="true">&#8981;</span>
               <input id="job-q" class="input" type="search" placeholder="Search title, company, location, field&hellip;" autocomplete="off">
             </div>
-            <div><label class="sr-only" for="job-field">Field</label><select id="job-field" class="input"><option value="All">All fields</option></select></div>
+            <div><label class="sr-only" for="job-region">Location</label><select id="job-region" class="input" style="padding-left:1rem"><option value="All">All locations</option></select></div>
+            <div><label class="sr-only" for="job-field">Sector</label><select id="job-field" class="input" style="padding-left:1rem"><option value="All">All sectors</option></select></div>
             <div><label class="sr-only" for="job-sort">Sort</label>
               <select id="job-sort" class="input">
                 <option value="deadline">Sort: soonest deadline</option>
@@ -50,11 +51,13 @@
                 <option value="az">Sort: organization A&ndash;Z</option>
               </select></div>
           </div>
-          <div class="chip-row" id="track-chips" role="group" aria-label="Filter by track"></div>
+          <div class="filter-group"><span class="lbl">Type</span><div class="chip-row" id="track-chips" role="group" aria-label="Filter by type"></div></div>
+          <div class="filter-group"><span class="lbl">Topic <small style="text-transform:none;letter-spacing:0;color:var(--muted)">(pick one or more)</small></span><div class="chip-row" id="topic-chips" role="group" aria-label="Filter by topic or discipline"></div></div>
           <div class="toolbar">
             <button type="button" class="chip" id="t-open" aria-pressed="false">Open &amp; rolling only</button>
             <button type="button" class="chip" id="t-cc" aria-pressed="false">CC alumni connection</button>
             <button type="button" class="chip" id="t-saved" aria-pressed="false">&#9733; Saved <span class="count">0</span></button>
+            <button type="button" class="btn btn-ghost btn-sm" id="clear-filters" hidden>Clear all filters</button>
           </div>
         </div>
 
