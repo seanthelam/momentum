@@ -57,6 +57,14 @@ HUB.EMPLOYERS = [
   {"name": "Intel", "domain": "intel.com", "url": "https://jobs.intel.com", "type": "Employer", "sectors": ["Semiconductors"], "cc": true, "aip": true, "note": ""},
   {"name": "Micron", "domain": "micron.com", "url": "https://www.micron.com/careers", "type": "Employer", "sectors": ["Semiconductors"], "cc": true, "aip": true, "note": ""},
   {"name": "Applied Materials", "domain": "appliedmaterials.com", "url": "https://careers.appliedmaterials.com", "type": "Employer", "sectors": ["Semiconductors"], "cc": false, "aip": true, "note": ""},
-  {"name": "Honeywell", "domain": "honeywell.com", "url": "https://careers.honeywell.com", "type": "Employer", "sectors": ["Aerospace", "Engineering"], "cc": true, "aip": false, "note": "CC Physics Alumni"}
+  {"name": "Honeywell", "domain": "honeywell.com", "url": "https://careers.honeywell.com", "type": "Employer", "sectors": ["Aerospace", "Engineering"], "cc": true, "aip": false, "note": "CC Physics Alumni"},
+  {"name": "MITRE", "domain": "mitre.org", "url": "https://careers.mitre.org", "type": "Employer", "sectors": ["Aerospace", "Engineering"], "cc": false, "aip": false, "note": ""},
+  {"name": "Scientific Application and Research Associates (SARA Inc.)", "domain": "sara.com", "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ef70ebea-8a68-404b-8a7a-79a43492bbd5&ccId=19000101_000001&type=MP&lang=en_US&selectedMenuKey=CurrentOpenings", "type": "Employer", "sectors": ["Engineering"], "cc": false, "aip": false, "note": ""},
+  {"name": "The Aerospace Corporation", "domain": "aerospace.org", "url": "https://aerospace.org/careers", "type": "Employer", "sectors": ["Aerospace", "Engineering"], "cc": false, "aip": false, "note": ""},
+  {"name": "Microchip Technology Inc.", "domain": "microchip.com", "url": "https://www.microchip.com/en-us/about/careers", "type": "Employer", "sectors": ["Aerospace", "Engineering", "Semiconductors", "Software & Data", "Medical"], "cc": false, "aip": false, "note": ""},
+  {"name": "Electro Magnetic Applications, Inc (EMA)", "domain": "ema3d.com", "url": "https://www.ema3d.com/career-opportunities/", "type": "Employer", "sectors": ["Aerospace", "Engineering", "Software & Data"], "cc": false, "aip": true, "note": ""},
+  {"name": "Kratos Defense & Security Solutions", "domain": "kratosdefense.com", "url": "https://www.kratosdefense.com/careers", "type": "Employer", "sectors": ["Aerospace", "Engineering", "Software & Data"], "cc": false, "aip": true, "note": ""}
+  
+
 ];
 
