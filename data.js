@@ -88,7 +88,7 @@ HUB.COURSES = [
 HUB.CAREERS = [
   {
     id: "aerospace", icon: "✦", name: "Aerospace & Space Systems",
-    blurb: "Spacecraft, propulsion, guidance, sensors, and mission design. Physics bachelors typically enter as systems, test, optics, or GNC engineers — your first-principles training is the differentiator.",
+    blurb: "Spacecraft, propulsion, guidance, sensors, and mission design. Physics bachelors typically enter as systems, test, optics, or GNC engineers — your physics background is the differentiator.",
     courses: { "p-mech":1,"p-em":1,"p-thermo":1,"m-de":1,"m-linalg":1,"c-intro":1, "p-elec":2,"p-comp":2,"m-num":2,"p-astro":2,"p-lab":2,"p-optics":2, "c-ds":3,"m-stats":3,"w-tech":3,"e-gis":3,"g-earth":3 },
     skills: ["Python / MATLAB for analysis and simulation", "Orbital mechanics & control basics", "Instrumentation, DAQ, and test", "Technical writing for requirements and reports"],
     roles: ["Systems engineer", "Optical / sensor engineer", "GNC / flight dynamics analyst", "Test & integration engineer", "Mission operations"],
@@ -109,7 +109,7 @@ HUB.CAREERS = [
   {
     id: "energy", icon: "☀", name: "Energy & Clean Technology",
     blurb: "Solar, storage, geothermal, nuclear, fusion, and grid technology. Thermodynamics and materials physics are the backbone; policy and economics make you much more effective.",
-    courses: { "p-thermo":1,"p-em":1,"ch-phys":1,"e-energy":1, "m-de":2,"p-solid":2,"ch-inorg":2,"c-intro":2,"m-stats":2,"p-comp":2, "ec-micro":3,"e-climate":3,"w-tech":3,"p-lab":3 },
+    courses: { "p-thermo":1,"p-em":1,"ch-phys":2,"e-energy":1, "m-de":2,"p-solid":2,"ch-inorg":2,"c-intro":2,"m-stats":2,"p-comp":2, "ec-micro":3,"e-climate":3,"w-tech":3,"p-lab":3 },
     skills: ["Thermodynamics & heat transfer", "Materials characterization", "Data analysis for performance and reliability", "Techno-economic reasoning"],
     roles: ["R&D associate", "Performance / reliability analyst", "Energy analyst", "Fusion / plasma technician or engineer", "Postbac at NREL"],
     employers: ["NREL (Golden, CO)", "Commonwealth Fusion Systems", "GE Vernova", "Xcel Energy", "First Solar", "Princeton Plasma Physics Lab", "DOE labs"],
