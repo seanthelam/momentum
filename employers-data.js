@@ -64,6 +64,8 @@ HUB.EMPLOYERS = [
   {"name": "Microchip Technology Inc.", "domain": "microchip.com", "url": "https://www.microchip.com/en-us/about/careers", "type": "Employer", "sectors": ["Aerospace", "Engineering", "Semiconductors", "Software & Data", "Medical"], "cc": false, "aip": false, "note": ""},
   {"name": "Electro Magnetic Applications, Inc (EMA)", "domain": "ema3d.com", "url": "https://www.ema3d.com/career-opportunities/", "type": "Employer", "sectors": ["Aerospace", "Engineering", "Software & Data"], "cc": false, "aip": true, "note": ""},
   {"name": "Kratos Defense & Security Solutions", "domain": "kratosdefense.com", "url": "https://www.kratosdefense.com/careers", "type": "Employer", "sectors": ["Aerospace", "Engineering", "Software & Data"], "cc": false, "aip": true, "note": ""}
+  {"name": "Type One Energy Group", "domain": "typeoneenergy.com", "url": "https://typeoneenergy.com/careers/", "type": "Employer", "sectors": ["Engineering", "Software & Data", "Energy", "Climate & Environment"], "cc": false, "aip": false, "note": "Fusion company."}
+  {"name": "Commonwealth Fusion Systems", "domain": "cfs.energy", "url": "https://jobs.lever.co/cfsenergy", "type": "Employer", "sectors": ["Engineering", "Software & Data", "Energy", "Climate & Environment"], "cc": false, "aip": false, "note": "Fusion company."}
   
 
 ];
